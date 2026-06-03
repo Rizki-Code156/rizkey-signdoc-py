@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+instance/
+*.db
+
+# Uploads & generated files
+uploads/
+static/qrcodes/
+
+# IDE
+.vscode/
+.idea/
